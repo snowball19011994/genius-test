@@ -410,14 +410,14 @@ ul {
   width: 180px;
   height: 120px;
   left: 0;
-  background-image: url(/Lessons_HTML_CSS/images/bread-decor-smal.png);
+  background-image: url(/images/bread-decor-smal.png);
 }
 
 .footer::after {
   width: 380px;
   height: 190px;
   right: 0;
-  background-image: url(/Lessons_HTML_CSS/images/bread-decor-large.png);
+  background-image: url(/images/bread-decor-large.png);
 }
 
 /* Modal */
